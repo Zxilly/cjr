@@ -18,7 +18,7 @@
     "preview": "vite preview --host 127.0.0.1"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "5.3.0",
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
     "@fontsource-variable/noto-sans-sc": "5.3.1",
     "@fontsource/patua-one": "5.3.0",
     "@radix-ui/react-tabs": "1.2.1",
