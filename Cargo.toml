@@ -26,7 +26,7 @@ thiserror = "=2.0.21"
 windows-sys = { version = "=0.101.0", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_System_Threading", "Win32_System_Console", "Win32_System_IO", "Win32_System_JobObjects", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Registry", "Win32_Security"] }
 
 [target.'cfg(unix)'.dependencies]
-libc = "=0.2.191"
+libc = "=0.2.192"
 nix = { version = "=0.32.0", default-features = false, features = ["signal"] }
 scopeguard = "=1.2.0"
 rustix = { version = "=1.1.6", features = ["fs", "process", "termios"] }
