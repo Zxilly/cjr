@@ -30,7 +30,7 @@ libc = "=0.2.192"
 nix = { version = "=0.32.0", default-features = false, features = ["signal"] }
 scopeguard = "=1.2.0"
 rustix = { version = "=1.1.6", features = ["fs", "process", "termios"] }
-signal-hook = "=0.4.6"
+signal-hook = "=0.4.7"
 
 [lints.rust]
 unsafe_op_in_unsafe_fn = "deny"
