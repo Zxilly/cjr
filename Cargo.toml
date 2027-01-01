@@ -29,7 +29,7 @@ windows-sys = { version = "=0.101.0", features = ["Win32_Foundation", "Win32_Sto
 libc = "=0.2.192"
 nix = { version = "=0.32.0", default-features = false, features = ["signal"] }
 scopeguard = "=1.2.0"
-rustix = { version = "=1.1.6", features = ["fs", "process", "termios"] }
+rustix = { version = "=1.1.7", features = ["fs", "process", "termios"] }
 signal-hook = "=0.4.6"
 
 [lints.rust]
